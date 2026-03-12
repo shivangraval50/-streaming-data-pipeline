@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Environment
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+
+# Data
+/data/
+*.log
+
+# Kafka/ClickHouse
+/kafka/
+/clickhouse/
+clickhouse
+
+# Screenshots
+screenshots/
